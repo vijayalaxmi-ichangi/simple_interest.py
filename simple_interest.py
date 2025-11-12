@@ -23,8 +23,8 @@ if __name__=="__main__":
             print("Principle amount:",p)
             print("Rate of interest:",r)
             print("Time in years:",t)
-            interest=calculate_simple_interest(p, r, t)
-            print(f"\nSimple interest = {interest:.2f}")
+        interest=calculate_simple_interest(p, r, t)
+        print(f"\nSimple interest = {interest:.2f}")
     except ValueError:
             print("invalid input! please enter numeric values.")
         
